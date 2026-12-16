@@ -4,6 +4,12 @@ All notable changes to Stux.Music Status (status.stux.music) are documented here
 
 Since v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.16
+
+### Added
+
+- A "The Kit" group that checks the Stux.Music Kit's five sites: kit.stux.music, link.stux.music, site.stux.music, mail.stux.music and badge.stux.music
+
 ## v26.11.21
 
 ### Fixed
