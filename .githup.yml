@@ -44,6 +44,25 @@ groups:
         url: https://stuxmusic.github.io/
         description: Sends the org's default GitHub Pages address to github.com/StuxMusic
 
+  - name: The Kit
+    description: The Stux.Music Kit, the tools Stux.Music gives its artists.
+    monitors:
+      - name: Stux.Music Kit
+        url: https://kit.stux.music/
+        description: The Stux.Music Kit's home, and every tool in it
+      - name: Stux.Music Link
+        url: https://link.stux.music/
+        description: Smart links for every release, straight to the stores
+      - name: Stux.Music Site
+        url: https://site.stux.music/
+        description: Websites for artists, on their own domains
+      - name: Stux.Music Mail
+        url: https://mail.stux.music/
+        description: Email for artists, on their own domains
+      - name: Stux.Music Badge
+        url: https://badge.stux.music/
+        description: A verified badge that proves an artist's page is really theirs
+
   - name: Artists
     description: Sites for Stux.Music's artists.
     monitors:
