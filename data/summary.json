@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798208046,
+ "updated": 1798208347,
  "name": "Stux.Music Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 776,
-   "checked_at": 1798208045,
+   "ms": 1359,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1796614320,
     "from": "down",
@@ -22,21 +22,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 99.837,
-    "90d": 98.657,
-    "all": 98.657
+    "90d": 98.658,
+    "all": 98.658
    },
    "avg_ms": {
-    "24h": 783,
-    "7d": 743,
-    "30d": 829,
+    "24h": 802,
+    "7d": 746,
+    "30d": 830,
     "90d": 1212,
     "all": 1212
    },
    "totals": {
-    "checks": 2459,
-    "available": 2426,
-    "ms_sum": 2939912,
-    "ms_n": 2426,
+    "checks": 2460,
+    "available": 2427,
+    "ms_sum": 2941271,
+    "ms_n": 2427,
     "first": 1790864623
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://artists.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 188,
-   "checked_at": 1798208045,
+   "ms": 151,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1790865523,
     "from": "down",
@@ -69,10 +69,10 @@
     "all": 181
    },
    "totals": {
-    "checks": 2483,
-    "available": 2480,
-    "ms_sum": 448849,
-    "ms_n": 2480,
+    "checks": 2484,
+    "available": 2481,
+    "ms_sum": 449000,
+    "ms_n": 2481,
     "first": 1790864623
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://stuxmusic.github.io/",
    "status": "up",
    "code": 200,
-   "ms": 195,
-   "checked_at": 1798208045,
+   "ms": 33,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1793998138,
     "from": null,
@@ -98,17 +98,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 88,
+    "24h": 87,
     "7d": 98,
     "30d": 107,
     "90d": 108,
     "all": 108
    },
    "totals": {
-    "checks": 1150,
-    "available": 1150,
-    "ms_sum": 124308,
-    "ms_n": 1150,
+    "checks": 1151,
+    "available": 1151,
+    "ms_sum": 124341,
+    "ms_n": 1151,
     "first": 1793998138
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://kit.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 877,
-   "checked_at": 1798208045,
+   "ms": 275,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1797447013,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 813,
-    "7d": 820,
-    "30d": 819,
-    "90d": 819,
-    "all": 819
+    "24h": 795,
+    "7d": 817,
+    "30d": 817,
+    "90d": 817,
+    "all": 817
    },
    "totals": {
-    "checks": 270,
-    "available": 270,
-    "ms_sum": 220999,
-    "ms_n": 270,
+    "checks": 271,
+    "available": 271,
+    "ms_sum": 221274,
+    "ms_n": 271,
     "first": 1797447013
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://link.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 772,
-   "checked_at": 1798208045,
+   "ms": 1356,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1797447013,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 734,
-    "7d": 690,
-    "30d": 694,
-    "90d": 694,
-    "all": 694
+    "24h": 755,
+    "7d": 693,
+    "30d": 696,
+    "90d": 696,
+    "all": 696
    },
    "totals": {
-    "checks": 270,
-    "available": 270,
-    "ms_sum": 187296,
-    "ms_n": 270,
+    "checks": 271,
+    "available": 271,
+    "ms_sum": 188652,
+    "ms_n": 271,
     "first": 1797447013
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://site.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 990,
-   "checked_at": 1798208045,
+   "ms": 1352,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1797447013,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 882,
-    "7d": 828,
-    "30d": 815,
-    "90d": 815,
-    "all": 815
+    "24h": 898,
+    "7d": 830,
+    "30d": 817,
+    "90d": 817,
+    "all": 817
    },
    "totals": {
-    "checks": 270,
-    "available": 270,
-    "ms_sum": 220002,
-    "ms_n": 270,
+    "checks": 271,
+    "available": 271,
+    "ms_sum": 221354,
+    "ms_n": 271,
     "first": 1797447013
    },
    "incident": null
@@ -227,8 +227,8 @@
    "url": "https://mail.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 765,
-   "checked_at": 1798208045,
+   "ms": 1356,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1797875362,
     "from": "down",
@@ -236,23 +236,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 99.534,
-    "30d": 99.629,
-    "90d": 99.629,
-    "all": 99.629
+    "7d": 99.537,
+    "30d": 99.63,
+    "90d": 99.63,
+    "all": 99.63
    },
    "avg_ms": {
-    "24h": 789,
-    "7d": 818,
-    "30d": 806,
-    "90d": 806,
-    "all": 806
+    "24h": 808,
+    "7d": 821,
+    "30d": 808,
+    "90d": 808,
+    "all": 808
    },
    "totals": {
-    "checks": 270,
-    "available": 269,
-    "ms_sum": 216928,
-    "ms_n": 269,
+    "checks": 271,
+    "available": 270,
+    "ms_sum": 218284,
+    "ms_n": 270,
     "first": 1797447013
    },
    "incident": null
@@ -263,8 +263,8 @@
    "url": "https://badge.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 764,
-   "checked_at": 1798208045,
+   "ms": 994,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1797447013,
     "from": null,
@@ -278,17 +278,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 867,
-    "7d": 819,
+    "24h": 871,
+    "7d": 820,
     "30d": 818,
     "90d": 818,
     "all": 818
    },
    "totals": {
-    "checks": 270,
-    "available": 270,
-    "ms_sum": 220732,
-    "ms_n": 270,
+    "checks": 271,
+    "available": 271,
+    "ms_sum": 221726,
+    "ms_n": 271,
     "first": 1797447013
    },
    "incident": null
@@ -299,8 +299,8 @@
    "url": "https://stuxsharp.com/",
    "status": "up",
    "code": 200,
-   "ms": 1061,
-   "checked_at": 1798208045,
+   "ms": 1161,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1796614320,
     "from": "down",
@@ -314,17 +314,17 @@
     "all": 99.308
    },
    "avg_ms": {
-    "24h": 870,
-    "7d": 801,
-    "30d": 785,
+    "24h": 880,
+    "7d": 803,
+    "30d": 786,
     "90d": 932,
     "all": 932
    },
    "totals": {
-    "checks": 2459,
-    "available": 2442,
-    "ms_sum": 2276197,
-    "ms_n": 2442,
+    "checks": 2460,
+    "available": 2443,
+    "ms_sum": 2277358,
+    "ms_n": 2443,
     "first": 1790864623
    },
    "incident": null
@@ -335,8 +335,8 @@
    "url": "https://sharp.stux.music/human-enlightenment",
    "status": "up",
    "code": 200,
-   "ms": 1218,
-   "checked_at": 1798208045,
+   "ms": 1213,
+   "checked_at": 1798208345,
    "last_change": {
     "at": 1796614320,
     "from": "down",
@@ -350,17 +350,17 @@
     "all": 99.593
    },
    "avg_ms": {
-    "24h": 905,
-    "7d": 733,
+    "24h": 916,
+    "7d": 735,
     "30d": 770,
     "90d": 1002,
     "all": 1002
    },
    "totals": {
-    "checks": 2459,
-    "available": 2449,
-    "ms_sum": 2453417,
-    "ms_n": 2449,
+    "checks": 2460,
+    "available": 2450,
+    "ms_sum": 2454630,
+    "ms_n": 2450,
     "first": 1790864623
    },
    "incident": null
@@ -371,8 +371,8 @@
    "url": "https://sharp.media.stux.music/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 325,
-   "checked_at": 1798208046,
+   "ms": 46,
+   "checked_at": 1798208346,
    "last_change": {
     "at": 1793998138,
     "from": null,
@@ -386,17 +386,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 165,
+    "24h": 162,
     "7d": 180,
     "30d": 198,
     "90d": 209,
     "all": 209
    },
    "totals": {
-    "checks": 1150,
-    "available": 1150,
-    "ms_sum": 239974,
-    "ms_n": 1150,
+    "checks": 1151,
+    "available": 1151,
+    "ms_sum": 240020,
+    "ms_n": 1151,
     "first": 1793998138
    },
    "incident": null
@@ -407,8 +407,8 @@
    "url": "https://artistpage.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 183,
-   "checked_at": 1798208046,
+   "ms": 31,
+   "checked_at": 1798208346,
    "last_change": {
     "at": 1790864623,
     "from": null,
@@ -422,17 +422,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 107,
+    "24h": 105,
     "7d": 127,
     "30d": 144,
     "90d": 184,
     "all": 184
    },
    "totals": {
-    "checks": 2483,
-    "available": 2483,
-    "ms_sum": 456856,
-    "ms_n": 2483,
+    "checks": 2484,
+    "available": 2484,
+    "ms_sum": 456887,
+    "ms_n": 2484,
     "first": 1790864623
    },
    "incident": null
@@ -443,8 +443,8 @@
    "url": "https://soonpage.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 312,
-   "checked_at": 1798208046,
+   "ms": 28,
+   "checked_at": 1798208346,
    "last_change": {
     "at": 1790864623,
     "from": null,
@@ -458,17 +458,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 113,
+    "24h": 111,
     "7d": 122,
-    "30d": 146,
+    "30d": 145,
     "90d": 183,
     "all": 183
    },
    "totals": {
-    "checks": 2483,
-    "available": 2483,
-    "ms_sum": 453531,
-    "ms_n": 2483,
+    "checks": 2484,
+    "available": 2484,
+    "ms_sum": 453559,
+    "ms_n": 2484,
     "first": 1790864623
    },
    "incident": null
@@ -479,8 +479,8 @@
    "url": "https://maintenancepage.stux.music/",
    "status": "up",
    "code": 200,
-   "ms": 255,
-   "checked_at": 1798208046,
+   "ms": 29,
+   "checked_at": 1798208346,
    "last_change": {
     "at": 1790864623,
     "from": null,
@@ -494,17 +494,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 106,
+    "24h": 104,
     "7d": 120,
     "30d": 129,
     "90d": 174,
     "all": 174
    },
    "totals": {
-    "checks": 2483,
-    "available": 2483,
-    "ms_sum": 431998,
-    "ms_n": 2483,
+    "checks": 2484,
+    "available": 2484,
+    "ms_sum": 432027,
+    "ms_n": 2484,
     "first": 1790864623
    },
    "incident": null
@@ -515,8 +515,8 @@
    "url": "https://global.media.stux.music/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 301,
-   "checked_at": 1798208046,
+   "ms": 65,
+   "checked_at": 1798208346,
    "last_change": {
     "at": 1790864623,
     "from": null,
@@ -530,17 +530,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 147,
+    "24h": 144,
     "7d": 169,
     "30d": 178,
     "90d": 242,
     "all": 242
    },
    "totals": {
-    "checks": 2483,
-    "available": 2483,
-    "ms_sum": 601643,
-    "ms_n": 2483,
+    "checks": 2484,
+    "available": 2484,
+    "ms_sum": 601708,
+    "ms_n": 2484,
     "first": 1790864623
    },
    "incident": null
@@ -548,7 +548,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 33,
-  "every": 2626
+  "checks": 34,
+  "every": 2556
  }
 }
