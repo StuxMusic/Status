@@ -22,21 +22,21 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Stux.Music | [Stux.Music](https://stux.music/) | Up | 100.00% | 100.00% | 99.84% | 829 ms |
-| Stux.Music | [Stux.Music Artists](https://artists.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 142 ms |
-| Stux.Music | [Stux.Music GitHub Pages Redirect](https://stuxmusic.github.io/) | Up | 100.00% | 100.00% | 100.00% | 104 ms |
-| The Kit | [Stux.Music Kit](https://kit.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 777 ms |
-| The Kit | [Stux.Music Link](https://link.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 644 ms |
-| The Kit | [Stux.Music Site](https://site.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 806 ms |
-| The Kit | [Stux.Music Mail](https://mail.stux.music/) | Up | 100.00% | 100.00% | 99.76% | 797 ms |
-| The Kit | [Stux.Music Badge](https://badge.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 782 ms |
-| Artists | [Stux Sharp](https://stuxsharp.com/) | Up | 100.00% | 100.00% | 99.84% | 725 ms |
+| Stux.Music | [Stux.Music](https://stux.music/) | Up | 100.00% | 100.00% | 99.84% | 808 ms |
+| Stux.Music | [Stux.Music Artists](https://artists.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 134 ms |
+| Stux.Music | [Stux.Music GitHub Pages Redirect](https://stuxmusic.github.io/) | Up | 100.00% | 100.00% | 100.00% | 102 ms |
+| The Kit | [Stux.Music Kit](https://kit.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 772 ms |
+| The Kit | [Stux.Music Link](https://link.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 632 ms |
+| The Kit | [Stux.Music Site](https://site.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 787 ms |
+| The Kit | [Stux.Music Mail](https://mail.stux.music/) | Up | 100.00% | 100.00% | 99.76% | 778 ms |
+| The Kit | [Stux.Music Badge](https://badge.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 786 ms |
+| Artists | [Stux Sharp](https://stuxsharp.com/) | Up | 100.00% | 100.00% | 99.84% | 703 ms |
 | Artists | [Sharp.Stux.Music](https://sharp.stux.music/human-enlightenment) | Up | 100.00% | 100.00% | 99.84% | 693 ms |
-| Artists | [Stux Sharp Media CDN](https://sharp.media.stux.music/icon.png) | Up | 100.00% | 100.00% | 100.00% | 199 ms |
-| Templates | [Stux.Music Artistpage](https://artistpage.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 121 ms |
-| Templates | [Stux.Music Soonpage](https://soonpage.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 142 ms |
-| Templates | [Stux.Music Maintenancepage](https://maintenancepage.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 137 ms |
-| Shared | [Stux.Music Media CDN](https://global.media.stux.music/icon.png) | Up | 100.00% | 100.00% | 100.00% | 178 ms |
+| Artists | [Stux Sharp Media CDN](https://sharp.media.stux.music/icon.png) | Up | 100.00% | 100.00% | 100.00% | 177 ms |
+| Templates | [Stux.Music Artistpage](https://artistpage.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 112 ms |
+| Templates | [Stux.Music Soonpage](https://soonpage.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 122 ms |
+| Templates | [Stux.Music Maintenancepage](https://maintenancepage.stux.music/) | Up | 100.00% | 100.00% | 100.00% | 119 ms |
+| Shared | [Stux.Music Media CDN](https://global.media.stux.music/icon.png) | Up | 100.00% | 100.00% | 100.00% | 162 ms |
 <!-- githup:end -->
 
 ## What's monitored
